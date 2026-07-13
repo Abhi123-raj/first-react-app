@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: lightblue;
+}
+
+.product-list-page {
+    padding: 40px;
+}
+
+.list-title {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 30px;
+    font-size: 35px;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    
+}
+
+.product-card {
+    border: 1px solid black;
+    padding: 15px;
+    width: 200px;
+    background: white;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0px 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.product-card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.product-card p {
+    margin: 8px 0;
+    color: #444;
+    text-align: center;
+}
+
+.product-card strong {
+    color: #111;
+    width: 250px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+
+    .product-list-page {
+        padding: 20px;
+    }
+
+    .list-title {
+        font-size: 28px;
+    }
+}
+.product-image{
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+.delete-btn{
+    display: block;
+    margin: 10px auto;
+}
+
+.image-box{
+    width: 180px;
+    height: 180px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search-container{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.search-container input{
+    padding: 8px;
+    margin-right: 10px;
+    background-color: lightcyan;
+}
+
+.search-container button{
+    padding: 8px 12px;
+    background-color: lightseagreen;
+}
+.update-container{
+    width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    background: rgb(103, 119, 141);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.update-title{
+    text-align: center;
+    color: wheat;
+    margin-bottom: 20px;
+}
+
+.update-container input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid beige;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.update-btn{
+    width: 100%;
+    padding: 12px;
+    background-color: lightseagreen;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.update-btn:hover{
+    background-color: #084db3;
+}
